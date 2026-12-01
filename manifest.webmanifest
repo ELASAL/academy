@@ -5,7 +5,7 @@
   "description": "موقع أكاديمية العسال للملاكمة ولوحة إدارة المشتركين.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./admin.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0a090a",

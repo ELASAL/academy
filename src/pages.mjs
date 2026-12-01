@@ -75,7 +75,7 @@ function home(b) {
         <section class="hero" aria-labelledby="hero-title">
             <picture class="hero-media">
                 <source media="(max-width: 700px)" srcset="${b}assets/hero-bg-720.webp">
-                <img src="${b}assets/hero-bg.webp" width="2048" height="1152" alt="أجواء أكاديمية العسال للملاكمة" fetchpriority="high" decoding="async">
+                <img src="${b}assets/hero-bg.webp" width="1920" height="1080" alt="أجواء أكاديمية العسال للملاكمة" fetchpriority="high" decoding="async">
             </picture>
             <div class="hero-shade" aria-hidden="true"></div>
             <div class="container hero-inner">
@@ -248,7 +248,7 @@ function home(b) {
       path: '',
       title: `${NAME} | تدريب ملاكمة في مدينة نصر`,
       description: `تدريب ملاكمة فردي وجماعي مع ${COACH} في الحي السابع والحي الثامن بمدينة نصر. باقات تبدأ من ${fromGroup} شهريًا. احجز أول حصة على واتساب.`,
-      preload: [{href: 'assets/hero-bg.webp', srcset: './assets/hero-bg-720.webp 720w, ./assets/hero-bg.webp 2048w'}],
+      preload: [{href: 'assets/hero-bg.webp', srcset: './assets/hero-bg-720.webp 720w, ./assets/hero-bg.webp 1920w'}],
       jsonLd: gymGraph()
     }
   });
