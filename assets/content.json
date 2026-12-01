@@ -441,6 +441,78 @@
    "height": 1120,
    "category": "مناسبات",
    "caption": "تهنئة عيد ميلاد المهندس محمد عبد المنعم من أكاديمية العسال"
+  },
+  {
+   "image": "assets/media/gallery-01.webp",
+   "thumb": "assets/media/gallery-01-600.webp",
+   "width": 892,
+   "height": 1200,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "من أجواء التدريب في أكاديمية العسال"
+  },
+  {
+   "image": "assets/media/gallery-02.webp",
+   "thumb": "assets/media/gallery-02-600.webp",
+   "width": 892,
+   "height": 1200,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "مشاهد من التدريب والحرص على الأداء الصحيح"
+  },
+  {
+   "image": "assets/media/gallery-03.webp",
+   "thumb": "assets/media/gallery-03-600.webp",
+   "width": 892,
+   "height": 1200,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "لحظة تركيز أثناء التدريب"
+  },
+  {
+   "image": "assets/media/gallery-04.webp",
+   "thumb": "assets/media/gallery-04-600.webp",
+   "width": 1200,
+   "height": 675,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "جوانب من أجواء الأكاديمية"
+  },
+  {
+   "image": "assets/media/gallery-05.webp",
+   "thumb": "assets/media/gallery-05-600.webp",
+   "width": 1200,
+   "height": 675,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "تدريبات الملاكمة والدفاع عن النفس"
+  },
+  {
+   "image": "assets/media/gallery-06.webp",
+   "thumb": "assets/media/gallery-06-600.webp",
+   "width": 1200,
+   "height": 675,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "جوانب من نشاط الأكاديمية"
+  },
+  {
+   "image": "assets/media/gallery-07.webp",
+   "thumb": "assets/media/gallery-07-600.webp",
+   "width": 892,
+   "height": 1200,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "تفاني والتزام في التدريب"
+  },
+  {
+   "image": "assets/media/gallery-08.webp",
+   "thumb": "assets/media/gallery-08-600.webp",
+   "width": 892,
+   "height": 1200,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "لحظة تعليم وتطبيق التكنيك"
+  },
+  {
+   "image": "assets/media/gallery-09.webp",
+   "thumb": "assets/media/gallery-09-600.webp",
+   "width": 892,
+   "height": 1200,
+   "category": "من تدريبات الأكاديمية",
+   "caption": "جوانب من تدريبات الأكاديمية"
   }
  ],
  "settings": {
@@ -466,6 +538,7 @@
   "الكابتن",
   "الأكاديمية",
   "نصائح وشروحات",
+  "من تدريبات الأكاديمية",
   "مناسبات"
  ],
  "phone": "01004969332",
