@@ -443,10 +443,20 @@ export const GALLERY = [
   {...img('academy-shield', 1600, 1000), category: 'الأكاديمية', caption: 'شعار أكاديمية العسال للملاكمة', transparent: true},
   {...img('vanguard-logo', 1080, 1080), category: 'الأكاديمية', caption: 'Vanguard Boxing Academy — Mohamed Elassal'},
   ...POSTS.map(post => ({image: post.image, thumb: post.thumb, width: post.width, height: post.height, category: 'نصائح وشروحات', caption: post.title, post: post.slug})),
-  {...img('birthday-mohamed-abdelmonem', 1080, 1120), category: 'مناسبات', caption: 'تهنئة عيد ميلاد المهندس محمد عبد المنعم من أكاديمية العسال'}
+  {...img('birthday-mohamed-abdelmonem', 1080, 1120), category: 'مناسبات', caption: 'تهنئة عيد ميلاد المهندس محمد عبد المنعم من أكاديمية العسال'},
+  // Images added on request (compressed to WEBP: full + 600px thumb).
+  {...img('gallery-01', 892, 1200), category: 'من تدريبات الأكاديمية', caption: 'من أجواء التدريب في أكاديمية العسال'},
+  {...img('gallery-02', 892, 1200), category: 'من تدريبات الأكاديمية', caption: 'مشاهد من التدريب والحرص على الأداء الصحيح'},
+  {...img('gallery-03', 892, 1200), category: 'من تدريبات الأكاديمية', caption: 'لحظة تركيز أثناء التدريب'},
+  {...img('gallery-04', 1200, 675), category: 'من تدريبات الأكاديمية', caption: 'جوانب من أجواء الأكاديمية'},
+  {...img('gallery-05', 1200, 675), category: 'من تدريبات الأكاديمية', caption: 'تدريبات الملاكمة والدفاع عن النفس'},
+  {...img('gallery-06', 1200, 675), category: 'من تدريبات الأكاديمية', caption: 'جوانب من نشاط الأكاديمية'},
+  {...img('gallery-07', 892, 1200), category: 'من تدريبات الأكاديمية', caption: 'تفاني والتزام في التدريب'},
+  {...img('gallery-08', 892, 1200), category: 'من تدريبات الأكاديمية', caption: 'لحظة تعليم وتطبيق التكنيك'},
+  {...img('gallery-09', 892, 1200), category: 'من تدريبات الأكاديمية', caption: 'جوانب من تدريبات الأكاديمية'}
 ];
 
-export const GALLERY_CATEGORIES = ['الكابتن', 'الأكاديمية', 'نصائح وشروحات', 'مناسبات'];
+export const GALLERY_CATEGORIES = ['الكابتن', 'الأكاديمية', 'نصائح وشروحات', 'من تدريبات الأكاديمية', 'مناسبات'];
 
 // Video links (YouTube, Facebook, Instagram reels, TikTok, Vimeo) are added from the dashboard; none by default.
 export const VIDEOS = [];
