@@ -468,7 +468,7 @@ p { text-wrap: pretty; }
 .hero-inner > :nth-child(4) { animation-delay: .3s; }
 .hero-inner > :nth-child(5) { animation-delay: .4s; }
 
-.hero h1 { margin-block-start: 18px; font-size: clamp(2.5rem, 5.2vw, 4.6rem); line-height: 1.15; }
+.hero h1 { margin-block-start: 6px; font-size: clamp(1.6rem, 3.4vw, 2.99rem); font-weight: 700; line-height: 1.2; }
 .hero-inner > h1 { max-inline-size: 760px; }
 
 /* Desktop: the photo fills the side opposite the copy so the coach never sits behind the text. */
@@ -2002,7 +2002,7 @@ a.contact-card:hover { transform: translateY(-3px); }
             linear-gradient(to top, var(--ink) 6%, rgb(10 9 10 / .88) 40%, rgb(10 9 10 / .2) 72%, rgb(10 9 10 / .5) 100%);
     }
 
-    .hero h1 { font-size: clamp(2.3rem, 10.5vw, 3.2rem); }
+    .hero h1 { font-size: clamp(1.5rem, 6.8vw, 2.1rem); }
     .hero-actions .btn { flex: 1 1 100%; }
     .hero-chips { gap: 8px 16px; font-size: .86rem; }
     .scroll-cue { display: none; }
