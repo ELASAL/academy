@@ -65,6 +65,7 @@ export function head({b, path, title, description, image = 'assets/og-image.jpg'
   const lines = [
     '<meta charset="UTF-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
+    `<link rel="preconnect" href="${SUPABASE_URL}" crossorigin>`,
     `<meta http-equiv="Content-Security-Policy" content="${CSP}">`,
     '<meta name="referrer" content="strict-origin-when-cross-origin">',
     '<meta name="theme-color" content="#0b0a0b">',
