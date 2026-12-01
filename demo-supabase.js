@@ -472,7 +472,9 @@ const STORE = 'elasal-demo-db-v2';
 let demoInstance = null;
 
 // Fictional members in different situations (active, expiring soon, expired, owing money), relative to today.
-function seedDemo(fake) {
+// Seeds the demo dataset into a fake Supabase instance. Exported so scripts/export-demo-sql.mjs
+// can generate an importable SQL file from the exact same data the browser demo uses.
+export function seedDemo(fake) {
   const adminId = fake.addUser(DEMO_ACCOUNTS.admin.email, DEMO_ACCOUNTS.admin.password, 'admin');
   const memberUser = fake.addUser(DEMO_ACCOUNTS.member.email, DEMO_ACCOUNTS.member.password, 'member');
   fake.restoreSession({access_token: 'seed', user: {id: adminId, email: DEMO_ACCOUNTS.admin.email}});

@@ -21,27 +21,13 @@ Before the dashboard works, run `supabase/schema.sql` once in the Supabase SQL E
 first admin — see [SUPABASE.ar.md](SUPABASE.ar.md). The dashboard needs a **secure context**
 (`https://` or `http://localhost`); opening the files with `file://` will not work.
 
-### Try it without a Supabase project (demo mode)
+### Demo data
 
-You can explore the dashboard and member portal with an in-memory Supabase — no account, no database,
-no schema needed. Open any page with the `?demo` query parameter:
-
-```
-http://localhost:8080/academy/admin.html?demo     # dashboard
-http://localhost:8080/academy/account.html?demo   # member portal
-```
-
-Demo mode runs against `demo-supabase.js`, a browser stand-in for Supabase (auth, the query builder,
-the `admin_*` RPCs, RLS, and Storage as data-URLs). Data is seeded in the browser's `localStorage`
-(`elasal-demo-db-v2`) and never leaves the device. Sign in with:
-
-| Role | E-mail | Password |
-| --- | --- | --- |
-| Admin | `admin@elasal.demo` | `Elasal@2026` |
-| Member | `member@elasal.demo` | `Elasal@2026` |
-
-Use **«إعادة ضبط البيانات التجريبية»** (in the yellow banner) to reset everything. Open the pages
-without `?demo` once your real Supabase project is ready. See [SUPABASE.ar.md](SUPABASE.ar.md) for the
+`supabase/demo-data.sql` is a ready-to-import SQL dump that recreates the sample dataset (members,
+subscriptions, payments, attendance, expenses) in a real Supabase project. Run `supabase/schema.sql`
+first, then paste `supabase/demo-data.sql` into the Supabase SQL Editor and Run. Demo logins —
+`admin@elasal.demo` / `member@elasal.demo` with password `Elasal@2026` — must be created in the
+dashboard (passwords are intentionally not exported). See [SUPABASE.ar.md](SUPABASE.ar.md) for the
 full Arabic walkthrough.
 
 ## Project layout
